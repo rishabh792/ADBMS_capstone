@@ -1,0 +1,94 @@
+[
+  {
+    "studentId": "S1001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@college.edu",
+    "age": 19,
+    "department": "Computer Science",
+    "semester": 3,
+    "gpa": 8.4,
+    "courses": [
+      "Data Structures",
+      "Database Systems",
+      "Operating Systems"
+    ],
+    "city": "Chandigarh",
+    "enrolled": true
+  },
+  {
+    "studentId": "S1002",
+    "name": "Priya Verma",
+    "email": "priya.verma@college.edu",
+    "age": 20,
+    "department": "Electronics",
+    "semester": 5,
+    "gpa": 9.1,
+    "courses": [
+      "VLSI Design",
+      "Signal Processing"
+    ],
+    "city": "Mumbai",
+    "enrolled": true
+  },
+  {
+    "studentId": "S1003",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@college.edu",
+    "age": 21,
+    "department": "Mechanical",
+    "semester": 5,
+    "gpa": 7.6,
+    "courses": [
+      "Thermodynamics",
+      "Fluid Mechanics"
+    ],
+    "city": "Pune",
+    "enrolled": true
+  },
+  {
+    "studentId": "S1004",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@college.edu",
+    "age": 19,
+    "department": "Computer Science",
+    "semester": 3,
+    "gpa": 9.3,
+    "courses": [
+      "Data Structures",
+      "Database Systems",
+      "Machine Learning"
+    ],
+    "city": "Chennai",
+    "enrolled": true
+  },
+  {
+    "studentId": "S1005",
+    "name": "Karan Singh",
+    "email": "karan.singh@college.edu",
+    "age": 22,
+    "department": "Electronics",
+    "semester": 7,
+    "gpa": 7.9,
+    "courses": [
+      "Embedded Systems",
+      "Control Systems"
+    ],
+    "city": "Jaipur",
+    "enrolled": true
+  },
+  {
+    "studentId": "S1006",
+    "name": "Neha Gupta",
+    "email": "neha.gupta@college.edu",
+    "age": 21,
+    "department": "Mechanical",
+    "semester": 5,
+    "gpa": 6.8,
+    "courses": [
+      "Thermodynamics",
+      "CAD/CAM"
+    ],
+    "city": "Lucknow",
+    "enrolled": false
+  }
+]
